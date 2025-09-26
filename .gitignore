@@ -5,6 +5,9 @@
 /.pnp
 .pnp.js
 
+# To ignore the .pnpm-store folder created by pnpm
+.pnpm-store/
+
 # testing
 /coverage
 
